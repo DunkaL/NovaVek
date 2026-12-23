@@ -1,6 +1,7 @@
 # NovaVek
 
-Catalog website for LED luminaires: products, product pages, company information, documentation, and contacts.
+Catalog website for LED luminaires: products, product pages, company
+information, documentation, and contacts.
 
 ## Live Demo
 
@@ -8,14 +9,14 @@ Catalog website for LED luminaires: products, product pages, company information
 
 ## Website Pages
 
-| Page            | Link                                           |
-| --------------- | ---------------------------------------------- |
-| Home            | https://dunkal.github.io/NovaVek/              |
-| Products        | https://dunkal.github.io/NovaVek/products      |
-| Product page    | https://dunkal.github.io/NovaVek/product       |
-| About company   | https://dunkal.github.io/NovaVek/about-company |
-| Documentation   | https://dunkal.github.io/NovaVek/documentation |
-| Contacts        | https://dunkal.github.io/NovaVek/contacts      |
+| Page          | Link                                           |
+| ------------- | ---------------------------------------------- |
+| Home          | https://dunkal.github.io/NovaVek/              |
+| Products      | https://dunkal.github.io/NovaVek/products      |
+| Product page  | https://dunkal.github.io/NovaVek/product       |
+| About company | https://dunkal.github.io/NovaVek/about-company |
+| Documentation | https://dunkal.github.io/NovaVek/documentation |
+| Contacts      | https://dunkal.github.io/NovaVek/contacts      |
 
 ## Technologies
 
@@ -41,3 +42,7 @@ Catalog website for LED luminaires: products, product pages, company information
 ### Contacts
 
 ![Contacts page with a map and a list of dealers](screenshots/contacts.jpg)
+
+## 📄 License
+
+All rights to content (texts, images, brand) belong to their respective owners.
