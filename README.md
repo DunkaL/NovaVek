@@ -1,33 +1,32 @@
 # NovaVek
 
-Сайт-каталог светодиодных светильников: продукция, карточки товаров, информация
-о компании, документация и контакты.
+Catalog website for LED luminaires: products, product pages, company information, documentation, and contacts.
 
-## Рабочее демо
+## Live Demo
 
-[![Открыть демо](https://img.shields.io/badge/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C_%D0%B4%D0%B5%D0%BC%D0%BE-dunkal.github.io%2FNovaVek-8CC63F?style=for-the-badge&logo=githubpages&logoColor=white)](https://dunkal.github.io/NovaVek/)
+[![Open demo](https://img.shields.io/badge/Open_demo-dunkal.github.io%2FNovaVek-8CC63F?style=for-the-badge&logo=githubpages&logoColor=white)](https://dunkal.github.io/NovaVek/)
 
-## Страницы сайта
+## Website Pages
 
-| Страница        | Ссылка                                         |
+| Page            | Link                                           |
 | --------------- | ---------------------------------------------- |
-| Главная         | https://dunkal.github.io/NovaVek/              |
-| Продукция       | https://dunkal.github.io/NovaVek/products      |
-| Карточка товара | https://dunkal.github.io/NovaVek/product       |
-| О компании      | https://dunkal.github.io/NovaVek/about-company |
-| Документация    | https://dunkal.github.io/NovaVek/documentation |
-| Контакты        | https://dunkal.github.io/NovaVek/contacts      |
+| Home            | https://dunkal.github.io/NovaVek/              |
+| Products        | https://dunkal.github.io/NovaVek/products      |
+| Product page    | https://dunkal.github.io/NovaVek/product       |
+| About company   | https://dunkal.github.io/NovaVek/about-company |
+| Documentation   | https://dunkal.github.io/NovaVek/documentation |
+| Contacts        | https://dunkal.github.io/NovaVek/contacts      |
 
-## Скриншоты
+## Screenshots
 
-### Главная страница
+### Home page
 
-![Главная страница сайта NovaVek](screenshots/home.jpg)
+![NovaVek home page](screenshots/home.jpg)
 
-### Карточка товара
+### Product page
 
-![Карточка товара «Светильник Фасад»](screenshots/product.jpg)
+![Product page for the "Fasad" luminaire](screenshots/product.jpg)
 
-### Контакты
+### Contacts
 
-![Страница контактов с картой и списком дилеров](screenshots/contacts.jpg)
+![Contacts page with a map and a list of dealers](screenshots/contacts.jpg)
