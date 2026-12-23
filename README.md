@@ -17,6 +17,17 @@ Catalog website for LED luminaires: products, product pages, company information
 | Documentation   | https://dunkal.github.io/NovaVek/documentation |
 | Contacts        | https://dunkal.github.io/NovaVek/contacts      |
 
+## Technologies
+
+- **HTML5** — semantic markup across six static pages
+- **CSS3** — Bootstrap-based styles bundled into `css/styles.min.css`
+- **JavaScript (jQuery)** — interactivity and UI logic
+- **lightSlider** — product and banner sliders
+- **lightGallery** — image galleries
+- **Lazy loading** — images loaded on demand via `IntersectionObserver`
+- **Yandex Maps** — embedded map on the contacts page
+- **GitHub Pages** — static hosting for the live demo
+
 ## Screenshots
 
 ### Home page
